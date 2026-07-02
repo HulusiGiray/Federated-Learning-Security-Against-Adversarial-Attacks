@@ -1,0 +1,111 @@
+{
+  "num_clients": 9,
+  "num_classes": 2,
+  "non_iid": true,
+  "balance": true,
+  "partition": "device_heterogeneous",
+  "Size of samples for labels in clients": [
+    [
+      [
+        0,
+        7540
+      ],
+      [
+        1,
+        74960
+      ]
+    ],
+    [
+      [
+        0,
+        7515
+      ],
+      [
+        1,
+        74985
+      ]
+    ],
+    [
+      [
+        0,
+        7565
+      ],
+      [
+        1,
+        37435
+      ]
+    ],
+    [
+      [
+        0,
+        7485
+      ],
+      [
+        1,
+        75015
+      ]
+    ],
+    [
+      [
+        0,
+        7556
+      ],
+      [
+        1,
+        74944
+      ]
+    ],
+    [
+      [
+        0,
+        7507
+      ],
+      [
+        1,
+        74993
+      ]
+    ],
+    [
+      [
+        0,
+        7469
+      ],
+      [
+        1,
+        37531
+      ]
+    ],
+    [
+      [
+        0,
+        7549
+      ],
+      [
+        1,
+        74951
+      ]
+    ],
+    [
+      [
+        0,
+        7537
+      ],
+      [
+        1,
+        74963
+      ]
+    ]
+  ],
+  "client_device_map": {
+    "0": "Danmini_Doorbell",
+    "1": "Ecobee_Thermostat",
+    "2": "Ennio_Doorbell",
+    "3": "Philips_B120N10_Baby_Monitor",
+    "4": "Provision_PT_737E_Security_Camera",
+    "5": "Provision_PT_838_Security_Camera",
+    "6": "Samsung_SNH_1011_N_Webcam",
+    "7": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+    "8": "SimpleHome_XCS7_1003_WHT_Security_Camera"
+  },
+  "description": "Each client corresponds to a different N-BaIoT device."
+}
